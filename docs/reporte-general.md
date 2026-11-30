@@ -55,7 +55,7 @@ Al ampliar el estudio a toda la facultad y a tres olas, también se puede estudi
 **Diseño.**
 
 - **Población:** estudiantes de todas las carreras de la Facultad de Ciencias Físicas y Matemáticas (CFM) matriculados en 2026. Esperamos unos 350 respondientes.
-- **Tres olas**, una por semestre: 2026-II, 2027-I y 2027-II. Cada encuesta toma entre 10 y 15 minutos y se envía por el correo UdeC.
+- **Tres olas**, una por semestre: 2026-II, 2027-I y 2027-II. Cada encuesta toma entre 8 y 13 minutos y se envía por el correo UdeC.
 - **Deserción observada** en el registro académico (matrícula en 2027 y 2028), con autorización explícita de cada participante. No se infiere de quién deja de responder.
 - **Aplicación propia** en lugar de Google Forms. Los análisis usan códigos, nunca nombres.
 
@@ -87,52 +87,52 @@ mbase/.style={rectangle, rounded corners=2pt, font=\scriptsize\sffamily, align=l
 % --- Entrada ---------------------------------------------------------------
 \node[mcol=3.8cm] (tA) at (0,0) {Entrada};
 \node[mentra=3.8cm, below=of tA] (ctx)
-  {\textbf{Contexto} (6, ítems nuevos)\\primera generación, trabajo remunerado y horas, vivienda, traslado, primera opción, otra carrera previa\\{\color{acento}$\triangleright$ pantallas 19, 20 y 21}};
+  {\textbf{Contexto} (6, ítems nuevos)\\primera generación, trabajo remunerado y horas, vivienda, traslado, primera opción, otra carrera previa\\{\color{acento}$\triangleright$ pantallas 18, 19 y 20}};
 \node[mreg=3.8cm, below=of ctx] (reg)
   {\textbf{Registro académico}\\puntajes de admisión, créditos aprobados (con autorización)\\{\color{acento}$\triangleright$ autorización en la pantalla 2}};
 \node[mentra=3.8cm, below=of reg] (fam)
-  {\textbf{Apoyo de la familia}\\MSPSS, subescala Familia (4)\\{\color{acento}$\triangleright$ pantalla 17}};
+  {\textbf{Apoyo de la familia}\\MSPSS, subescala Familia (4)\\{\color{acento}$\triangleright$ pantalla 16}};
 \node[mfuera=3.8cm, below=of fam] (amig)
   {\textbf{MSPSS Amigos y Otros significativos} (8)\\se pisan con la red y la ESPU\\{$\triangleright$ no está en la encuesta}};
 
 % --- Integración académica ---------------------------------------------------
 \node[mcol=4cm] (tB1) at (5.2,0) {Integración académica};
 \node[mentra=4cm, below=of tB1] (uwes)
-  {\textbf{Compromiso académico}\\UWES-9S (9): vigor, dedicación, absorción\\{\color{acento}$\triangleright$ pantalla 13}};
+  {\textbf{Compromiso académico}\\UWES-9S (9): vigor, dedicación, absorción\\{\color{acento}$\triangleright$ pantalla 12}};
 \node[mentra=4cm, below=of uwes] (ases)
-  {\textbf{Autoeficacia académica}\\ASES (8)\\{\color{acento}$\triangleright$ pantalla 14}};
+  {\textbf{Autoeficacia académica}\\ASES (8)\\{\color{acento}$\triangleright$ pantalla 13}};
 \node[mentra=4cm, below=of ases] (redac)
-  {\textbf{Redes de ayuda (G2) y de estudio (G3)}\\nombres de una lista (2)\\{\color{acento}$\triangleright$ pantallas 6 y 7}};
+  {\textbf{Redes de ayuda (G2) y de estudio (G3)}\\nombres de una lista (2)\\{\color{acento}$\triangleright$ pantallas 5 y 6}};
 \node[mentra=4cm, below=of redac] (metaac)
-  {\textbf{Metapercepción}\\cuántos creo que me nombraron en G2 y G3 (2)\\{\color{acento}$\triangleright$ pantalla 8}};
+  {\textbf{Metapercepción}\\cuántos creo que me nombraron en G2 y G3 (2)\\{\color{acento}$\triangleright$ pantalla 7}};
 \node[mfuera=4cm, below=of metaac] (esa)
   {\textbf{Satisfacción académica}, ESA (7)\\se pisa con el UWES\\{$\triangleright$ no está en la encuesta}};
 \node[mentra=4cm, below=of esa] (inciv)
-  {\textbf{Incivilidad docente}\\WIS corta, adaptada (4) + 1 ítem nuevo\\{\color{acento}$\triangleright$ pantalla 18}};
+  {\textbf{Incivilidad docente}\\WIS corta, adaptada (4) + 1 ítem nuevo\\{\color{acento}$\triangleright$ pantalla 17}};
 \node[mfuera=4cm, below=of inciv] (doc)
   {\textbf{Apoyo docente a la autonomía}\\LCQ-5 (5)\\{$\triangleright$ no está en la encuesta}};
 
 % --- Integración social ------------------------------------------------------
 \node[mcol=4cm] (tB2) at (10.3,0) {Integración social};
 \node[mentra=4cm, below=of tB2] (espu)
-  {\textbf{Sentido de pertenencia}\\ESPU (10): integración social, orgullo\\{\color{acento}$\triangleright$ pantalla 15}};
+  {\textbf{Sentido de pertenencia}\\ESPU (10): integración social, orgullo\\{\color{acento}$\triangleright$ pantalla 14}};
 \node[mentra=4cm, below=of espu] (ucla)
-  {\textbf{Soledad}\\UCLA-3 (3)\\{\color{acento}$\triangleright$ pantalla 16}};
+  {\textbf{Soledad}\\UCLA-3 (3)\\{\color{acento}$\triangleright$ pantalla 15}};
 \node[mentra=4cm, below=of ucla] (redaf)
-  {\textbf{Red de confianza (G1)}\\nombres de una lista (1)\\{\color{acento}$\triangleright$ pantalla 5}};
+  {\textbf{Red de confianza (G1)}\\nombres de una lista (1)\\{\color{acento}$\triangleright$ pantalla 4}};
 \node[mentra=4cm, below=of redaf] (metaaf)
-  {\textbf{Metapercepción}\\cuántos creo que me nombraron en G1 (1)\\{\color{acento}$\triangleright$ pantalla 8}};
+  {\textbf{Metapercepción}\\cuántos creo que me nombraron en G1 (1)\\{\color{acento}$\triangleright$ pantalla 7}};
 \node[mentra=4cm, below=of metaaf] (lazos)
-  {\textbf{Lazos fuera de la nómina}\\amistades en otras facultades (1)\\{\color{acento}$\triangleright$ pantalla 9}};
+  {\textbf{Lazos fuera de la nómina}\\amistades en otras facultades (1)\\{\color{acento}$\triangleright$ pantalla 8}};
 
 % --- Intención -----------------------------------------------------------------
 \node[mcol=3.8cm] (tC) at (16.0,0) {Intención (abandono y cambio de carrera)};
 \node[mentra=3.8cm, below=6mm of tC] (f2)
-  {\textbf{Fase 2: pensamientos} (6)\\la ven todos\\{\color{acento}$\triangleright$ pantalla 10}};
+  {\textbf{Fase 2: pensamientos} (6)\\la ven todos\\{\color{acento}$\triangleright$ pantalla 9}};
 \node[mcond=3.8cm, below=of f2] (f3)
-  {\textbf{Fase 3: deliberación} (6)\\solo si en la fase 2 hubo algo distinto de «1»\\{\color{acento}$\triangleright$ pantalla 11}};
+  {\textbf{Fase 3: deliberación} (6)\\solo si en la fase 2 hubo algo distinto de «1»\\{\color{acento}$\triangleright$ pantalla 10}};
 \node[mcond=3.8cm, below=of f3] (f4)
-  {\textbf{Fase 4: búsqueda de información} (6)\\solo si en la fase 3 hubo algo distinto de «1»\\{\color{acento}$\triangleright$ pantalla 12}};
+  {\textbf{Fase 4: búsqueda de información} (6)\\solo si en la fase 3 hubo algo distinto de «1»\\{\color{acento}$\triangleright$ pantalla 11}};
 \node[mfuera=3.8cm, below=of f4] (f15)
   {\textbf{Fases 1 (no encajar) y 5 (decisión final)} (12)\\la 1 se pisa con UWES y ESPU; la 5 casi no varía\\{$\triangleright$ no está en la encuesta}};
 
@@ -188,7 +188,7 @@ La escala original describe la decisión de abandonar como un proceso de cinco f
 Son el aporte distintivo del proyecto. Siguen el formato usual de los *generadores de nombres* del análisis de redes sociales en cursos y escuelas:
 
 - **Una relación por pregunta**, con un período de referencia: las instrucciones dicen que todo es sobre este semestre.
-- **Se reconoce en una lista, no se recuerda de memoria.** Cada pregunta muestra la nómina completa de la CFM, agrupada por año de ingreso, con un buscador por nombre. Quien responde no aparece en la lista: su nombre queda fuera desde la pantalla de identificación.
+- **Se reconoce en una lista, no se recuerda de memoria.** Cada pregunta muestra la nómina completa de la CFM, agrupada por cohorte (los nombres se despliegan al tocarla), con un buscador por nombre. Quien responde no aparece en la lista: su nombre queda fuera desde la pantalla de identificación.
 - **Casillas, con un máximo amplio de 15** para no truncar las redes de quien tiene muchos vínculos. Solo al llegar a 15 aparece un aviso y las demás casillas se desactivan. Si no hay nadie, se marca «No hay nadie», que se guarda como una respuesta (cero vínculos) y no como un dato faltante.
 - **Cada marca es un vínculo con dirección**, de quien marca a quien es marcado. Se exporta como una lista de vínculos con códigos, nunca con nombres. Quien no responde igual es parte de la red: otros pueden haberlo marcado.
 
@@ -242,13 +242,13 @@ También revisamos y descartamos: la «ESPU» peruana de Correa-Rojas et al. (20
 # Largo de la encuesta
 
 \begin{nota}
-\textbf{22 pantallas, entre 10 y 15 minutos.} Las escalas suman entre 45 y 57 ítems (unos 5 a 6,5 minutos a 7 segundos por ítem), según cuántas fases de intención vea cada persona. El resto es el consentimiento, la identificación, las tres preguntas de redes con su metapercepción y seis preguntas de contexto, de a dos por pantalla.
+\textbf{21 pantallas, entre 8 y 13 minutos.} Las escalas suman entre 45 y 57 ítems (unos 5 a 6,5 minutos a 7 segundos por ítem), según cuántas fases de intención vea cada persona. El resto es el consentimiento, la identificación, las tres preguntas de redes con su metapercepción y seis preguntas de contexto, de a dos por pantalla.
 \end{nota}
 
 | Bloque | Ítems | Pantallas |
 |:-------|:-----:|:---------:|
 | Bienvenida, consentimiento (con autorización del registro) e identificación | 2 | 3 |
-| Redes: instrucciones, G1, G2, G3, metapercepción y lazos fuera | 7 | 6 |
+| Redes: G1, G2, G3, metapercepción y lazos fuera | 7 | 5 |
 | Intención de abandono y de cambio de carrera | 6 a 18 | 1 a 3 |
 | UWES-9S, ASES, ESPU, UCLA-3, MSPSS Familia e incivilidad | 39 | 6 |
 | Contexto y cierre con comentario abierto | 7 a 8 | 4 |

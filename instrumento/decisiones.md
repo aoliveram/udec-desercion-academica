@@ -54,7 +54,7 @@ Este documento registra las decisiones sobre el instrumento a medida que las tom
 
 **Qué queda fuera:** satisfacción académica (ESA), apoyo a la autonomía docente (LCQ-5) y las subescalas Amigos y Otros significativos de la MSPSS.
 
-**Tiempo estimado:** a ~7 segundos por ítem, las escalas toman unos 4 minutos y medio; quien vea las tres fases de intención suma 1 minuto y medio más (unos 6 en total). Con las redes y el contexto, la encuesta toma entre 10 y 15 minutos, y así lo dice la bienvenida.
+**Tiempo estimado:** a ~7 segundos por ítem, las escalas toman unos 4 minutos y medio; quien vea las tres fases de intención suma 1 minuto y medio más (unos 6 en total). Con las redes y el contexto, la encuesta toma entre 8 y 13 minutos, y así lo dice la bienvenida.
 
 # Decisiones
 
@@ -110,7 +110,7 @@ Adaptaciones al UWES, todas menores:
 - La instrucción del manual es larga, dice «en el trabajo» (error de copia de la versión para empleados) y explica cómo escribir un número en papel. La reemplazamos por una corta: «Indica con qué frecuencia te has sentido así en tus estudios». Los ítems y la escala no cambian.
 - «Bastante veces» (errata del manual) pasa a «Bastantes veces».
 - El ítem «Me “dejo llevar” cuando realizo mis tareas como estudiante» lleva una aclaración nuestra entre paréntesis: «(me concentro tanto que pierdo la noción del tiempo)». En Chile, «dejarse llevar» también se lee como dejar las tareas para última hora, que es lo contrario de la absorción que mide el ítem.
-- **En pantalla, las opciones van como números** (0 · Nunca, 1, 2, 3, 4, 5, 6 · Siempre), igual que las escalas de acuerdo. La etiqueta completa de cada punto («Regularmente (pocas veces al mes)», etc.) aparece en una burbuja al pasar el cursor; en el celular, al tocar la opción, si el navegador lo permite. Las etiquetas completas con su frecuencia se veían demasiado cargadas. La escala y su significado no cambian.
+- **En pantalla, las opciones van solo como números** (0 a 6), igual que las escalas de acuerdo, y la instrucción dice qué significan los extremos (0 es «Nunca», 6 es «Siempre»). Así la fila cabe en el celular. Lo mismo en las escalas de intención y en ASES, ESPU, MSPSS e incivilidad; en estas cuatro, los puntos del medio no tienen etiqueta. La etiqueta completa de cada punto («Regularmente (pocas veces al mes)», etc.) aparece en una burbuja al pasar el cursor; en el celular, al tocar la opción, si el navegador lo permite. Las etiquetas completas con su frecuencia se veían demasiado cargadas. La escala y su significado no cambian.
 
 **D8. Autoeficacia académica con la ASES completa, 8 ítems** (firme). Es de los mejores predictores individuales de permanencia, y su validación chilena tiene N = 4.950. El ítem 7 («Encuentro que mis actividades académicas son interesantes y apasionantes») se parece más a compromiso que a autoeficacia: lo dejamos, para no romper la validación, y lo revisaremos en el piloto.
 
@@ -137,7 +137,7 @@ Adaptaciones al UWES, todas menores:
 
 **D14. Las preguntas de contexto van de a dos por pantalla** (firme). Primera generación con trabajo remunerado, vivienda con traslado, y primera opción con otra carrera. La pregunta abierta de comentarios va en la misma pantalla que el cierre. Así la encuesta pasa de 24 a 20 pantallas (19 desde D15). Cada pregunta conserva su propia columna en la exportación.
 
-**D15. Consentimiento informado en una sola pantalla, versión 2.0** (provisoria hasta que la apruebe el CEBB). La pantalla trae un resumen, el documento completo en un desplegable (y en PDF para descargar), «¿Aceptas participar?» y la autorización del registro académico. La autorización sigue siendo una pregunta aparte (la ley pide autorizar cada fin por separado), con su propia columna, y se puede responder que no y participar igual. El documento completo (`encuesta/documentos/consentimiento-informado.md`) actualiza la versión 1.0, que ya no describía el estudio: toda la CFM, la app propia en vez de Google Forms, 10–15 minutos en tres olas, el registro académico, los compañeros nombrados que no participan, la seudonimización en vez de «anonimización», y la descarga en vez de una «copia firmada». En la segunda y la tercera ola se recordarán las condiciones, con la opción de retirarse, en vez de repetir el consentimiento completo.
+**D15. Consentimiento informado en una sola pantalla, versión 2.0** (provisoria hasta que la apruebe el CEBB). La pantalla trae un resumen, el documento completo en PDF (se abre en otra pestaña), «¿Aceptas participar?» y la autorización del registro académico. La autorización sigue siendo una pregunta aparte (la ley pide autorizar cada fin por separado), con su propia columna, y se puede responder que no y participar igual. El documento completo (`encuesta/documentos/consentimiento-informado.md`) actualiza la versión 1.0, que ya no describía el estudio: toda la CFM, la app propia en vez de Google Forms, 10–15 minutos en tres olas, el registro académico, los compañeros nombrados que no participan, la seudonimización en vez de «anonimización», y la descarga en vez de una «copia firmada». En la segunda y la tercera ola se recordarán las condiciones, con la opción de retirarse, en vez de repetir el consentimiento completo.
 
 **D16. Metapercepción para las tres redes, en una pantalla** (firme). Después de las tres preguntas de nombres, una pantalla pregunta cuántas personas cree cada quien que lo marcaron en cada red (confianza, ayuda y estudio). Cada versión mide algo distinto: sentirse alguien de confianza, sentirse visto como competente y como compañero de estudio. No hay un problema ético nuevo: es una percepción sobre uno mismo, y nadie recibe nunca cuántas personas lo marcaron de verdad.
 
@@ -146,7 +146,7 @@ Adaptaciones al UWES, todas menores:
 **D18. Generadores de nombres según la práctica usual en análisis de redes** (firme). Sin tiempo para jueces ni entrevistas cognitivas, los ajustamos a lo habitual en estudios de redes en cursos y escuelas:
 
 - **Nómina completa para reconocer** (no recordar de memoria), con un máximo amplio (15) para no truncar las redes de quien tiene muchos vínculos. La pantalla ya no muestra «Puedes marcar hasta 15; llevas 0»: el aviso aparece solo al llegar al máximo.
-- **Un período de referencia:** las instrucciones dicen que las preguntas son sobre este semestre.
+- **Un período de referencia:** las instrucciones, en la pantalla de identificación, dicen que las preguntas son sobre este semestre.
 - **Una relación por pregunta.** La red de ayuda pregunta solo a quiénes se les pide ayuda (un vínculo con dirección: quien pide → quien ayuda). Quitamos «o con quiénes comparas resultados», que es un vínculo recíproco y se pisa con la red de estudio. La metapercepción de ayuda cambia igual.
 
 **D19. Incivilidad docente: 4 ítems de la WIS corta más 1 ítem nuevo** (firme, 13 de noviembre). Tinto incluye la calidad de las interacciones con docentes en la integración social y académica, y Sharif-Nia et al. (2023) encuentran que el acoso de docentes aumenta la intención de abandono, sobre todo a través del sentido de pertenencia y la satisfacción con la carrera, que ya medimos.
@@ -162,6 +162,8 @@ Adaptaciones al UWES, todas menores:
 - **Cabecera solo en G1.** «Cosas importantes» es ambiguo: en entrevistas cognitivas, algunas personas no sabían precisarlo (Bailey y Marsden, 1999). La frase da ejemplos y normaliza tanto conversar como guardarse las cosas. G2 y G3 describen situaciones concretas y no la necesitan.
 - **Sin pregunta aparte de socialización,** por la duración de la encuesta. G1 mide la red de confianza; los lazos de convivencia sin confianza no se observan, y la fragmentación de G1 se interpreta como fragmentación de los lazos de confianza.
 - **Cambia su metapercepción.** Los códigos `g1_afinidad` y `meta_afinidad` se conservan.
+
+**D21. Nombres plegados por cohorte e instrucciones en la pantalla de identificación** (firme, 30 de noviembre). Cada cohorte se despliega al tocarla o al buscar un nombre, para no mostrar toda la nómina de una vez. Las instrucciones de las redes ya no ocupan una pantalla propia (de 22 a 21). Riesgo por revisar en la prueba: que se nombre menos a las cohortes que no se abren, lo que bajaría los vínculos entre cohortes.
 
 # Pendientes
 

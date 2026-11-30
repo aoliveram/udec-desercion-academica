@@ -31,7 +31,7 @@ artículo. Si se cambia la redacción, deja de ser la escala validada.
 
 Presupuesto: entre 45 y 57 ítems de escalas (5 a 6,5 min), según cuántas fases
 de intención vea cada persona. Con redes y contexto, la encuesta toma entre
-10 y 15 minutos. El detalle está en
+8 y 13 minutos. El detalle está en
 [`decisiones.pdf`](decisiones.pdf).
 
 Las fichas de abajo son de la etapa de búsqueda de escalas (octubre de 2026).
