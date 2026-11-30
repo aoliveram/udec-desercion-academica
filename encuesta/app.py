@@ -188,6 +188,8 @@ def render_roster_checklist(question, saved, context):
     nobody_before = st.session_state.get(nobody_key, saved == [])
     n_before = sum(checked_before.values())
 
+    if question.get("intro"):
+        st.markdown(italic(question["intro"]))
     st.markdown(f"**{question['label']}**")
     if n_before >= max_sel:
         st.caption(f"Llegaste al máximo de {max_sel} personas.")

@@ -2,7 +2,7 @@
 title: "Instrumento: decisiones tomadas"
 subtitle: "Qué escalas entran a la encuesta, por qué, y qué queda pendiente"
 author: "Aníbal Olivera Morales y Yannely V. Salas Gutiérrez"
-date: "Actualizado el 9 de noviembre de 2026"
+date: "Actualizado el 30 de noviembre de 2026"
 lang: es
 documentclass: article
 papersize: letter
@@ -139,7 +139,7 @@ Adaptaciones al UWES, todas menores:
 
 **D15. Consentimiento informado en una sola pantalla, versión 2.0** (provisoria hasta que la apruebe el CEBB). La pantalla trae un resumen, el documento completo en un desplegable (y en PDF para descargar), «¿Aceptas participar?» y la autorización del registro académico. La autorización sigue siendo una pregunta aparte (la ley pide autorizar cada fin por separado), con su propia columna, y se puede responder que no y participar igual. El documento completo (`encuesta/documentos/consentimiento-informado.md`) actualiza la versión 1.0, que ya no describía el estudio: toda la CFM, la app propia en vez de Google Forms, 10–15 minutos en tres olas, el registro académico, los compañeros nombrados que no participan, la seudonimización en vez de «anonimización», y la descarga en vez de una «copia firmada». En la segunda y la tercera ola se recordarán las condiciones, con la opción de retirarse, en vez de repetir el consentimiento completo.
 
-**D16. Metapercepción para las tres redes, en una pantalla** (firme). Después de las tres preguntas de nombres, una pantalla pregunta cuántas personas cree cada quien que lo marcaron en cada red (afinidad, ayuda y estudio). Cada versión mide algo distinto: sentirse integrado, sentirse visto como competente y como compañero de estudio. No hay un problema ético nuevo: es una percepción sobre uno mismo, y nadie recibe nunca cuántas personas lo marcaron de verdad.
+**D16. Metapercepción para las tres redes, en una pantalla** (firme). Después de las tres preguntas de nombres, una pantalla pregunta cuántas personas cree cada quien que lo marcaron en cada red (confianza, ayuda y estudio). Cada versión mide algo distinto: sentirse alguien de confianza, sentirse visto como competente y como compañero de estudio. No hay un problema ético nuevo: es una percepción sobre uno mismo, y nadie recibe nunca cuántas personas lo marcaron de verdad.
 
 **D17. «Padres», no «padres o tutores»** (firme). En la pregunta de primera generación: en la universidad no hay apoderados ni tutores.
 
@@ -156,6 +156,12 @@ Adaptaciones al UWES, todas menores:
 - **Se mide a nivel de cada estudiante,** no de asignatura ni de docente: nunca se pregunta por un nombre.
 - **No obliga a incluir la LCQ:** el apoyo a la autonomía es otro constructo, no el polo opuesto de la incivilidad. El ítem 9 de la ESPU da la mirada positiva sobre los docentes.
 - **Va al final de las escalas,** por ser la más sensible. El consentimiento nombra el tema.
+
+**D20. G1 pregunta por conversar sobre cosas importantes** (firme, 30 de noviembre). Reemplaza «pasas tiempo o conversas de temas que no son de la universidad», que captaba lazos débiles. El texto adapta el generador clásico de la General Social Survey (Burt, 1984), con la nómina y con «este semestre».
+
+- **Cabecera solo en G1.** «Cosas importantes» es ambiguo: en entrevistas cognitivas, algunas personas no sabían precisarlo (Bailey y Marsden, 1999). La frase da ejemplos y normaliza tanto conversar como guardarse las cosas. G2 y G3 describen situaciones concretas y no la necesitan.
+- **Sin pregunta aparte de socialización,** por la duración de la encuesta. G1 mide la red de confianza; los lazos de convivencia sin confianza no se observan, y la fragmentación de G1 se interpreta como fragmentación de los lazos de confianza.
+- **Cambia su metapercepción.** Los códigos `g1_afinidad` y `meta_afinidad` se conservan.
 
 # Pendientes
 

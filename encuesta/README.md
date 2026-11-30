@@ -70,7 +70,7 @@ página se crea con una función de [`motor/preguntas.py`](motor/preguntas.py):
 | `info(id, texto)` | Texto sin pregunta: bienvenida, instrucciones, cierre |
 | `consentimiento(id, texto)` | Acepto / No acepto. «No acepto» termina la encuesta y borra lo respondido |
 | `identificacion(id)` | «¿Quién eres tú?»: la persona elige su nombre de la nómina |
-| `nominacion(id, texto, maximo=15)` | Casillas con la nómina, por cohorte y con buscador, más «No hay nadie» |
+| `nominacion(id, texto, maximo=15)` | Casillas con la nómina, por cohorte y con buscador, más «No hay nadie». Con `introduccion=`, una frase en cursiva sobre la pregunta |
 | `opcion_unica(id, texto, opciones)` | Una pregunta, una respuesta |
 | `bloque(id, texto, items, opciones)` | Varias afirmaciones con la misma escala en una página (escalas validadas). Con `ayudas=[...]`, cada opción muestra una burbuja al pasar el cursor |
 | `numero(id, texto, minimo=0, maximo=None)` | Un número entero; `maximo="nomina"` usa el tamaño de la nómina |

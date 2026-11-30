@@ -82,11 +82,12 @@ def identificacion(id, texto="¿Quién eres tú? Busca y selecciona tu nombre en
     return {"id": id, "type": "self_id", "label": texto}
 
 
-def nominacion(id, texto, *, maximo=15, nadie="No hay nadie", constructo=None, fuente=None):
+def nominacion(id, texto, *, introduccion=None, maximo=15, nadie="No hay nadie", constructo=None, fuente=None):
     return {
         "id": id,
         "type": "roster_checklist",
         "label": texto,
+        "intro": introduccion,
         "max_selections": maximo,
         "nobody_label": nadie,
         "construct": constructo,

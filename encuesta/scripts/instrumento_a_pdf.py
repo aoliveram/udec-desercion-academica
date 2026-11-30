@@ -269,6 +269,7 @@ class Doc:
 
     def roster_checklist(self, q):
         parts = [
+            *([rf"\emph{{{inline(q['intro'])}}}\par\vspace{{6pt}}"] if q.get("intro") else []),
             rf"\qlabelbf{{{inline(q['label'])}}}",
             r"\field{Buscar por nombre}{}",
             r"\vspace{6pt}",

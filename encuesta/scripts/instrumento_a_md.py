@@ -76,6 +76,8 @@ def body(q):
         out.append(quote(f"**{q['label']}**"))
         out.append("\n\n*(lista desplegable con buscador: todas las personas de la nómina)*")
     elif t == "roster_checklist":
+        if q.get("intro"):
+            out.append(quote(f"*{q['intro']}*") + "\n\n")
         out.append(quote(f"**{q['label']}**"))
         out.append(
             f"\n\n*(casillas con la nómina, sin la propia persona, agrupadas por cohorte y con buscador; "

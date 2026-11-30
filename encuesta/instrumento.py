@@ -150,11 +150,12 @@ INSTRUCCIONES_REDES = info(
 
 G1_AFINIDAD = nominacion(
     "g1_afinidad",
-    "¿Con quiénes de la lista pasas tiempo o conversas de temas que no son de la universidad, "
-    "dentro o fuera del campus (también en línea)?",
+    "¿Con quiénes de la lista conversas sobre las cosas que son importantes para ti?",
+    introduccion="A veces conversamos con otras personas sobre cosas que nos importan (problemas, "
+    "decisiones o cómo nos sentimos), y a veces preferimos guardarlas.",
     maximo=15,
-    constructo="Integración social (red de afinidad)",
-    fuente="Reporte semestre 2026, §2.6 (G1)",
+    constructo="Integración social (red de confianza)",
+    fuente="Adaptado del generador «asuntos importantes» (Burt, 1984; General Social Survey); decisiones.md, D20",
 )
 
 G2_AYUDA = nominacion(
@@ -186,9 +187,10 @@ METAPERCEPCION = grupo(
         ),
         numero(
             "meta_afinidad",
-            "¿Cuántas personas crees que te marcaron como alguien con quien pasan tiempo o conversan?",
+            "¿Cuántas personas crees que te marcaron como alguien con quien conversan sobre las cosas "
+            "que son importantes para ellas?",
             maximo="nomina",
-            constructo="Metapercepción (red de afinidad)",
+            constructo="Metapercepción (red de confianza)",
             fuente="Reporte semestre 2026, §2.6",
         ),
         numero(

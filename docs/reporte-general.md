@@ -44,7 +44,7 @@ header-includes:
 
 # El proyecto en una página
 
-**Pregunta.** ¿La forma en que los estudiantes se relacionan entre sí (con quiénes pasan tiempo, a quiénes piden ayuda y con quiénes estudian), junto con cómo viven sus estudios, ayuda a anticipar quiénes dejan su carrera?
+**Pregunta.** ¿La forma en que los estudiantes se relacionan entre sí (con quiénes conversan sobre lo que les importa, a quiénes piden ayuda y con quiénes estudian), junto con cómo viven sus estudios, ayuda a anticipar quiénes dejan su carrera?
 
 **Marco teórico.** El modelo de integración de Tinto (1975): un estudiante persiste cuando está integrado en el sistema **académico** y en el **social** de la universidad. La novedad del proyecto es medir la integración social también desde afuera, con redes de estudiantes, y no solo con lo que cada persona declara.
 
@@ -119,7 +119,7 @@ mbase/.style={rectangle, rounded corners=2pt, font=\scriptsize\sffamily, align=l
 \node[mentra=4cm, below=of espu] (ucla)
   {\textbf{Soledad}\\UCLA-3 (3)\\{\color{acento}$\triangleright$ pantalla 16}};
 \node[mentra=4cm, below=of ucla] (redaf)
-  {\textbf{Red de afinidad (G1)}\\nombres de una lista (1)\\{\color{acento}$\triangleright$ pantalla 5}};
+  {\textbf{Red de confianza (G1)}\\nombres de una lista (1)\\{\color{acento}$\triangleright$ pantalla 5}};
 \node[mentra=4cm, below=of redaf] (metaaf)
   {\textbf{Metapercepción}\\cuántos creo que me nombraron en G1 (1)\\{\color{acento}$\triangleright$ pantalla 8}};
 \node[mentra=4cm, below=of metaaf] (lazos)
@@ -196,7 +196,7 @@ Las preguntas son nuevas (reporte del semestre 2026, §2.6).
 
 | Constructo | Pregunta (resumida) | Qué capta |
 |:-----------|:-------------------------------|:-------------------------------|
-| **Red de afinidad (G1)** | Con quiénes pasas tiempo o conversas de temas que no son de la universidad | Integración social, vista desde afuera |
+| **Red de confianza (G1)** | Con quiénes conversas sobre las cosas que son importantes para ti | Integración social, vista desde afuera |
 | **Red de ayuda (G2)** | A quiénes sueles pedirles ayuda cuando no entiendes una materia o un ejercicio | Integración académica: quién es recurso para quién |
 | **Red de estudio (G3)** | Con quiénes estudias o resuelves guías y tareas | Integración académica: colaboración |
 | **Metapercepción** (una por red) | Cuántas personas crees que te marcaron a ti | Sentirse integrado, visto como competente y como compañero de estudio. Se compara con lo que dice la red; nadie recibe nunca cuántas personas lo marcaron de verdad |
