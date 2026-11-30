@@ -265,7 +265,7 @@ Lo que sigue es el plan de análisis en grandes líneas; se afinará con los dat
 
 # Pendientes
 
-1. **Consentimiento 2.0:** contacto de la Dirección de Servicios Estudiantiles (DISE), dónde se guardan los datos y por cuánto tiempo. Envío al CEBB la semana del 16 de noviembre.
+1. **Consentimiento 2.0:** dónde se guardan los datos y por cuánto tiempo. Envío al CEBB la semana del 16 de noviembre.
 2. **Contacto de apoyo estudiantil** en la pantalla final de la encuesta.
 3. **Registro académico:** pedirlo con la carrera de matrícula. Si además queremos vía de admisión o beneficios, el consentimiento tiene que nombrarlos (hoy autoriza matrícula, puntajes de admisión y créditos aprobados).
 4. **Etiquetas de la ASES:** confirmarlas con Calderón, o cerrar el pendiente.

@@ -161,6 +161,6 @@ Adaptaciones al UWES, todas menores:
 
 1. Confirmar las etiquetas de la ASES con Calderón (D8).
 2. Pedir a Medrano la ESA referida a la carrera, si queremos reabrir D6.
-3. Completar el consentimiento 2.0 (contacto de la DISE, dónde se guardan los datos y por cuánto tiempo) y enviarlo al CEBB.
+3. Completar el consentimiento 2.0 (dónde se guardan los datos y por cuánto tiempo) y enviarlo al CEBB.
 4. Piloto: revisar el ítem 7 de la ASES, el ítem 4 de las escalas de intención (el más débil en la validación), la estructura de cada escala y las correlaciones entre constructos (AFC con todos, HTMT, EGA).
 5. Pedir el registro académico con la carrera de matrícula, no solo si sigue matriculado, para distinguir cambio de carrera de abandono (D3).

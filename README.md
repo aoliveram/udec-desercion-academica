@@ -75,8 +75,6 @@ Para solo verlo en local, `quarto preview libro-psicometria-2026`.
 
 **Encuesta.**
 
-- Teléfono de Bienestar Estudiantil en la pantalla final (Yannely). También va en el consentimiento.
-- Contacto de la DISE en el consentimiento.
 - Confirmar los teléfonos de la DEGyD en degyd.udec.cl.
 - Lista de inscritos: se pide a cada jefatura de carrera, después de la aprobación de los comités.
 

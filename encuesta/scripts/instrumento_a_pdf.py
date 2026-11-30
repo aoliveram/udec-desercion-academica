@@ -141,10 +141,10 @@ def esc(text):
 
 def inline(text):
     """Escapa y convierte el **negrita** y *cursiva* del Markdown de la app."""
-    out = esc(text)
+    out = esc(str(text).replace(r"\*", "\0"))  # asterisco literal
     out = re.sub(r"\*\*(.+?)\*\*", r"\\textbf{\1}", out)
     out = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"\\emph{\1}", out)
-    return out
+    return out.replace("\0", "*")
 
 
 def markdown(text):

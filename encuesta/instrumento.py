@@ -125,7 +125,8 @@ CONSENTIMIENTO = consentimiento(
     "respuestas individuales, y nadie recibirá un puntaje de riesgo. Los resultados se publican "
     "solo agregados.\n"
     "- **Riesgos:** algunas preguntas tocan temas como la soledad. Si algo te incomoda, puedes "
-    "escribir a la DISE [POR COMPLETAR: contacto] o al investigador responsable.\n"
+    "saltarte la pregunta o escribir a la DISE (disesalud@udec.cl). Para ayuda urgente, a cualquier "
+    "hora, llama al \\*4141. Al final de la encuesta hay más contactos.\n"
     "- **Contacto:** Dr. Hernán Astudillo (hastudil@udec.cl). Por tus derechos como participante: "
     "CEBB-UdeC (cebb@udec.cl).",
     documento=(Path(__file__).parent / "documentos" / "consentimiento-informado.md").read_text(encoding="utf-8"),
@@ -529,10 +530,13 @@ CIERRE = info(
     "cierre_texto",
     "Llegaste al final. Presiona **Enviar** para terminar.\n\n"
     "¡Gracias por participar!\n\n"
-    "**Contactos de apoyo psicológico o protocolos de actuación:**\n\n"
-    "- Orientación y apoyo psicológico, Dirección de Equidad de Género y Diversidad Sexual "
-    "(DEGyD): +56 9 6473 2663, degyd.udec.cl\n"
-    "- Orientación y apoyo psicológico, Bienestar Estudiantil: [POR COMPLETAR: teléfono]",
+    "**Si quieres conversar con alguien:**\n\n"
+    "- **Ahora, a cualquier hora:** \\*4141, Línea de Prevención del Suicidio (gratis desde celulares).\n"
+    "- **Salud mental:** Salud Responde, 600 360 7777, opción 2 (lunes a viernes, 8:30 a 20:00).\n"
+    "- **En la Facultad:** Italia Águila M., psicóloga, esaguila@udec.cl.\n"
+    "- **En la UdeC:** DISE, disesalud@udec.cl (Edificio Virginio Gómez). CADE, cade@udec.cl, "
+    "+56 41 266 1404.\n"
+    "- **Violencia o discriminación de género:** DEGyD, +56 9 6473 2663, degyd.udec.cl.",
 )
 
 

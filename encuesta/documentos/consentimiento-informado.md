@@ -39,7 +39,14 @@ Participar no te da un beneficio directo. Los resultados ayudarán a entender po
 
 ### Riesgos
 
-El riesgo es mínimo. Algunas preguntas tocan temas como la soledad, las relaciones con tus compañeros o el trato de tus profesores, y pueden causarte una leve incomodidad. El equipo no revisa respuestas individuales para detectar situaciones de riesgo, así que la encuesta no reemplaza los canales de apoyo o de denuncia de la Universidad. Puedes omitir cualquier pregunta. Si algo te afecta, puedes acudir a la Dirección de Servicios Estudiantiles (DISE) de la Universidad [POR COMPLETAR: contacto de la DISE] o escribir al investigador responsable.
+El riesgo es mínimo. Algunas preguntas tocan temas como la soledad, las relaciones con tus compañeros o el trato de tus profesores, y pueden causarte una leve incomodidad. El equipo no revisa respuestas individuales para detectar situaciones de riesgo, así que la encuesta no reemplaza los canales de apoyo o de denuncia de la Universidad. Puedes omitir cualquier pregunta. Si algo te afecta, puedes escribir al investigador responsable o acudir a:
+
+- **Ayuda urgente, a cualquier hora:** Línea de Prevención del Suicidio, \*4141 (gratis desde celulares).
+- **Orientación en salud mental:** Salud Responde, 600 360 7777, opción 2 (lunes a viernes, de 8:30 a 20:00).
+- **Psicóloga de la Facultad:** Italia Águila M., esaguila@udec.cl.
+- **Dirección de Servicios Estudiantiles (DISE):** disesalud@udec.cl, dise@udec.cl, Edificio Virginio Gómez.
+- **Centro de Apoyo al Desarrollo del Estudiante (CADE):** cade@udec.cl, +56 41 266 1404. Acompaña gratuitamente a estudiantes de pregrado en su adaptación universitaria.
+- **Violencia o discriminación de género:** Dirección de Equidad de Género y Diversidad Sexual (DEGyD), +56 9 6473 2663, degyd.udec.cl.
 
 ### Confidencialidad y protección de datos
 
