@@ -67,7 +67,7 @@ def body(q):
     elif t == "consent":
         out.append(quote(q["label"]))
         if q.get("document"):
-            out.append("\n\n*(desplegable «Leer el documento completo», con el texto de "
+            out.append("\n\n*(botón «Ver consentimiento completo (PDF)», que abre "
                        f"`{q.get('document_pdf') or 'el documento'}`)*")
         out.append("\n\n**¿Aceptas participar?** " + " · ".join(f"( ) {o}" for o in q["options"]))
         for m in q.get("members") or []:
@@ -75,6 +75,8 @@ def body(q):
     elif t == "self_id":
         out.append(quote(f"**{q['label']}**"))
         out.append("\n\n*(lista desplegable con buscador: todas las personas de la nómina)*")
+        if q.get("note"):
+            out.append("\n\n" + quote(q["note"]))
     elif t == "roster_checklist":
         if q.get("intro"):
             out.append(quote(f"*{q['intro']}*") + "\n\n")

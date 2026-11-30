@@ -128,15 +128,16 @@ Un CSV por nómina, por ejemplo `cfisicas-2026.csv`:
 
 ```csv
 N,NOMBRE,COHORTE
-1,Antonia Araya Soto,Ingreso 2025
-2,Benjamín Contreras Díaz,Ingreso 2026
+1,Antonia Araya Soto,Cohorte 2025
+2,Benjamín Contreras Díaz,Cohorte 2026
 ```
 
 - `N`: código estable de cada persona. Las nominaciones se guardan por código y
   los seudónimos se calculan desde él. **Debe ser el mismo en la ola 2** para
   que la misma persona tenga el mismo id.
 - `NOMBRE`: lo que se ve en pantalla.
-- `COHORTE` (opcional): agrupa las listas.
+- `COHORTE` (opcional): agrupa las listas. El texto se ve en pantalla (por
+  ejemplo, «Cohorte 2026») y cada cohorte se despliega al tocarla.
 
 Sirve el CSV que exporta Excel (con `,` o `;`). La nómina tiene nombres reales,
 así que **nunca va dentro del repositorio**: va en `data/nominas/` (excluida

@@ -20,7 +20,7 @@ Queremos saber si la integración social y académica de los estudiantes (con qu
 
 ### Qué implica participar
 
-Si aceptas, responderás una encuesta en línea en varios momentos, hasta dos veces por semestre, durante un máximo de cuatro años. Cada aplicación toma entre 10 y 15 minutos. La encuesta pregunta por:
+Si aceptas, responderás una encuesta en línea en varios momentos, hasta dos veces por semestre, durante un máximo de cuatro años. Cada aplicación toma entre 8 y 13 minutos. La encuesta pregunta por:
 
 - Tus compañeros y compañeras: con quiénes conversas sobre las cosas importantes para ti, a quiénes pides ayuda y con quiénes estudias, marcando nombres de una lista.
 - Tu experiencia de estudiar: compromiso con los estudios, confianza en tus capacidades académicas, sentido de pertenencia a la universidad, soledad, apoyo de tu familia y el trato que recibes de tus profesores y profesoras (sin preguntar nunca por un nombre).

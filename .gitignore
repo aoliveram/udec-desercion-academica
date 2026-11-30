@@ -5,6 +5,10 @@ playground/
 encuesta/data/
 encuesta/.streamlit/secrets.toml
 
+# Copia del PDF del consentimiento que sirve la app
+encuesta/static/*
+!encuesta/static/.gitkeep
+
 # Entorno y archivos generados
 .venv/
 __pycache__/

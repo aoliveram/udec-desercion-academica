@@ -282,7 +282,7 @@ def test_resume_link_lands_on_the_first_unanswered_page(env):
 
 def test_a_name_can_only_be_claimed_once(env):
     first = start()
-    while page(first)["id"] != "instrucciones_redes":
+    while page(first)["id"] != "g1_afinidad":
         first = answer_current_page(first)
 
     second = start()

@@ -58,10 +58,9 @@ def consentimiento(
     id, texto, *, acepto="Acepto participar", rechazo="No acepto", documento=None, documento_pdf=None,
     adicionales=(),
 ):
-    """`documento`: texto completo del consentimiento (Markdown), que se
-    muestra en un desplegable «Leer el documento completo»; `documento_pdf`:
-    ruta (relativa a la carpeta encuesta/) de un PDF que se ofrece para
-    descargar. `adicionales`: preguntas de opción única que van en la misma
+    """`documento`: texto completo del consentimiento (Markdown), para el anexo
+    del PDF del instrumento; `documento_pdf`: ruta (relativa a la carpeta
+    encuesta/) de un PDF que se abre en otra pestaña. `adicionales`: preguntas de opción única que van en la misma
     página, debajo de la decisión (p. ej. autorizar el registro académico);
     cada una conserva su id y su columna, y hay que responderlas para seguir
     (salvo si la persona no acepta participar)."""
@@ -78,8 +77,9 @@ def consentimiento(
     }
 
 
-def identificacion(id, texto="¿Quién eres tú? Busca y selecciona tu nombre en la lista."):
-    return {"id": id, "type": "self_id", "label": texto}
+def identificacion(id, texto="¿Quién eres tú? Busca y selecciona tu nombre en la lista.", *, nota=None):
+    """`nota`: texto opcional bajo la lista, p. ej. las instrucciones de lo que viene."""
+    return {"id": id, "type": "self_id", "label": texto, "note": nota}
 
 
 def nominacion(id, texto, *, introduccion=None, maximo=15, nadie="No hay nadie", constructo=None, fuente=None):
@@ -107,14 +107,17 @@ def opcion_unica(id, texto, opciones, *, constructo=None, fuente=None, invertido
     }
 
 
-def bloque(id, texto, items, opciones, *, ayudas=None, constructo=None, fuente=None, invertidos=()):
+def bloque(id, texto, items, opciones, *, ayudas=None, apilar_en_celular=False, constructo=None, fuente=None,
+           invertidos=()):
     """`items`: lista de pares (id_del_item, texto). `invertidos`: ids de los
     ítems que se puntúan al revés (solo documentación).
 
     `ayudas`: opcional, una lista del mismo largo que `opciones` con el texto
     que aparece en una burbuja al pasar el cursor sobre cada opción (None en
     una posición = sin burbuja). Sirve para mostrar opciones cortas ("0" a
-    "6") sin perder el significado de cada una."""
+    "6") sin perder el significado de cada una.
+
+    `apilar_en_celular`: en pantallas angostas, una opción por línea."""
     invertidos = set(invertidos)
     return {
         "id": id,
@@ -122,6 +125,7 @@ def bloque(id, texto, items, opciones, *, ayudas=None, constructo=None, fuente=N
         "label": texto,
         "options": list(opciones),
         "option_help": list(ayudas) if ayudas is not None else None,
+        "stack_on_phone": apilar_en_celular,
         "items": [
             {"id": item_id, "label": item_texto, "reverse_scored": item_id in invertidos}
             for item_id, item_texto in items

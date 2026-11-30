@@ -99,17 +99,28 @@ def render_info(question, saved, context):
     return True
 
 
+def public_pdf_url(pdf):
+    """URL of a copy of `pdf` in static/, the only folder Streamlit serves as
+    plain files. The content hash in the name keeps a browser from showing an
+    older version."""
+    content = pdf.read_bytes()
+    name = f"{pdf.stem}-{hashlib.sha256(content).hexdigest()[:8]}.pdf"
+    copy = settings.BASE_DIR / "static" / name
+    if not copy.exists():
+        copy.parent.mkdir(exist_ok=True)
+        tmp = copy.with_name(f"{uuid.uuid4().hex}.tmp")
+        tmp.write_bytes(content)
+        tmp.replace(copy)  # atomic: two people may open the page at once
+    return f"/app/static/{name}"
+
+
 def render_consent(question, saved, context):
     st.markdown(question["label"])
-    if question.get("document"):
-        with st.expander("Leer el documento completo"):
-            st.markdown(question["document"])
     if question.get("document_pdf"):
         pdf = settings.BASE_DIR / question["document_pdf"]
         if pdf.exists():
-            st.download_button(
-                "Descargar el documento (PDF)", pdf.read_bytes(), file_name=pdf.name,
-                mime="application/pdf", icon=":material/download:", key=f"{widget_key(question)}__pdf",
+            st.link_button(
+                "Ver consentimiento completo (PDF)", public_pdf_url(pdf), icon=":material/open_in_new:"
             )
     options = question["options"]
     prior = flow.consent_decision(question, saved)
@@ -146,6 +157,9 @@ def render_self_id(question, saved, context):
         placeholder="Busca tu nombre...",
         key=widget_key(question),
     )
+    if question.get("note"):
+        st.divider()
+        st.markdown(question["note"])
     if choice not in labels:
         return None
 
@@ -190,7 +204,8 @@ def render_roster_checklist(question, saved, context):
 
     if question.get("intro"):
         st.markdown(italic(question["intro"]))
-    st.markdown(f"**{question['label']}**")
+    with st.container(key=f"nominacion_{question['id']}"):  # sized up in the page CSS
+        st.markdown(f"**{question['label']}**")
     if n_before >= max_sel:
         st.caption(f"Llegaste al máximo de {max_sel} personas.")
     query = st.text_input(
@@ -199,7 +214,6 @@ def render_roster_checklist(question, saved, context):
         placeholder="Buscar por nombre",
         label_visibility="collapsed",
     )
-    summary = st.empty()
 
     needle = rosters.normalize(query.strip())
     visible = [p for p in people if needle in rosters.normalize(p.name)] if needle else people
@@ -208,12 +222,25 @@ def render_roster_checklist(question, saved, context):
 
     for cohort in dict.fromkeys(p.cohort for p in visible):
         members = [p for p in visible if p.cohort == cohort]
+        # Each cohort is folded until opened; a search opens the ones with
+        # matches. The label must stay constant: changing it (e.g. a count)
+        # would fold the section again after every click. The key keeps one
+        # question's open sections from carrying over to the next.
         if grouped:
-            st.markdown(f"**{cohort or 'Sin cohorte'}**")
-        cols = st.columns(3)
+            section = st.expander(
+                cohort or "Sin cohorte",
+                expanded=bool(needle),
+                # A keyed section ignores later changes to `expanded`, so a
+                # search uses sections of its own.
+                key=f"_cohort_{question['id']}_{cohort}{'_search' if needle else ''}",
+            )
+        else:
+            section = st.container()
+        cols = section.columns(3)
         for i, p in enumerate(members):
             disabled = nobody_before or (not checked_before[p.code] and n_before >= max_sel)
-            with cols[i % 3]:
+            # Down each column, so a phone (one column) keeps the order.
+            with cols[i // -(-len(members) // 3)]:
                 checked = st.checkbox(
                     p.name, value=checked_before[p.code], key=widget_key(question, p.code), disabled=disabled
                 )
@@ -235,8 +262,6 @@ def render_roster_checklist(question, saved, context):
         )
         ordered = ordered[:max_sel]
     if ordered:
-        names = {p.code: p.name for p in people}
-        summary.caption("Marcaste: " + ", ".join(names[c] for c in ordered))
         return ordered
     if nobody:
         return []
@@ -276,13 +301,23 @@ def option_tooltips_css(question):
     for n, text in enumerate(question["option_help"], start=1):
         if not text:
             continue
-        content = json.dumps(text)  # a valid CSS string literal, quotes escaped
+        content = json.dumps(text, ensure_ascii=False)  # a CSS string; CSS has no \uXXXX escapes
         rules.append(
             f"{scope}:nth-of-type({n}):hover::after {{ content: {content}; position: absolute; "
             "bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); white-space: nowrap; "
             "background: #31333F; color: #FFFFFF; font-size: 0.8rem; line-height: 1.3; "
             "padding: 4px 8px; border-radius: 6px; z-index: 1000; pointer-events: none; }"
         )
+    # On a phone a bubble centered on the first or last options would be cut
+    # off, so it's placed along the whole row instead, staying inside it.
+    last = max(len(question["option_help"]) - 1, 1)
+    rules.append("@media (max-width: 640px) {")
+    rules.append(f"{scope} {{ position: static; }}")
+    rules.append(f"{scope.removesuffix(' > label')} {{ position: relative; width: 100%; }}")
+    for n in range(last + 1):
+        x = round(100 * n / last, 1)
+        rules.append(f"{scope}:nth-of-type({n + 1}):hover::after {{ left: {x}%; transform: translateX(-{x}%); }}")
+    rules.append("}")
     return "<style>\n" + "\n".join(rules) + "\n</style>"
 
 
@@ -294,9 +329,17 @@ def italic(text):
 def render_likert_block(question, saved, context):
     # The block's instruction in italics and each statement in bold, so the
     # eye lands on what has to be answered.
-    st.markdown(italic(question["label"]))
+    for n, para in enumerate(p for p in question["label"].split("\n\n") if p.strip()):
+        if n:
+            st.space("small")  # sets a subtitle apart from the instruction
+        st.markdown(italic(para))
     if question.get("option_help"):
         st.html(option_tooltips_css(question))
+    if question.get("stack_on_phone"):
+        st.html(
+            f'<style>@media (max-width: 640px) {{ [class*="st-key-{widget_key(question)}__"] '
+            'div[role="radiogroup"] { flex-direction: column; align-items: flex-start; } }</style>'
+        )
     options = question["options"]
     saved = flow.clean_block_answers(question, saved if isinstance(saved, dict) else {})
     answers = {}
@@ -518,6 +561,11 @@ st.html(
     f"html {{ font-size: {settings.BASE_FONT_SIZE_PX}px; }}"
     '[data-testid="stWidgetLabel"] p, div[role="radiogroup"] label p, '
     '[data-testid="stCheckbox"] label p { font-size: 1rem; }'
+    # A name generator's question outweighs the cohort headings below it.
+    '[class*="st-key-nominacion_"] p { font-size: 1.2rem; line-height: 1.35; }'
+    # «Anterior» and «Siguiente» share a row even on a phone.
+    '.st-key-navegacion [data-testid="stHorizontalBlock"] { flex-wrap: nowrap; }'
+    '.st-key-navegacion [data-testid="stColumn"] { min-width: 0; width: 50%; flex: 1 1 0; }'
     # On a phone, tighter spacing keeps a 1-to-7 row of numbers on one line.
     '@media (max-width: 480px) { div[role="radiogroup"] { column-gap: 0.4rem; } }'
     "</style>"
@@ -601,6 +649,15 @@ if not flow.is_shown(QUESTIONS[idx], saved_data, QUESTIONS):
     st.session_state["_page"] = idx
 question = QUESTIONS[idx]
 
+# The page is always these same top-level blocks, in this order, whatever it
+# shows. If the navigation bar (a keyed container) changed position between
+# pages, the browser could be left with a second, dead copy of it.
+scroll_slot = st.container()
+header_slot = st.container()
+body_slot = st.container()
+prompt_slot = st.container()
+nav_slot = st.container(key="navegacion")  # side by side also on a phone (page CSS)
+
 # --- landed on a new page: close the one we left, open a new visit window ------
 
 if st.session_state.get("_visit_page_index") != idx:
@@ -618,15 +675,16 @@ if st.session_state.get("_visit_page_index") != idx:
     st.session_state.pop("_omit_prompt", None)
     audit.append_event(conn, respondent_id, "page_entered", {"question_id": question["id"]})
 
-    st.html(scroll_to_top_script(), unsafe_allow_javascript=True)
+    scroll_slot.html(scroll_to_top_script(), unsafe_allow_javascript=True)
 
 # --- the page itself -------------------------------------------------------------
 
-st.progress((idx + 1) / len(QUESTIONS))
-st.caption(f"Página {idx + 1} de {len(QUESTIONS)}")
+header_slot.progress((idx + 1) / len(QUESTIONS))
+header_slot.caption(f"Página {idx + 1} de {len(QUESTIONS)}")
 
 saved_value = saved_data.get(question["id"], {}).get("value")
-value = RENDERERS[question["type"]](question, saved_value, context)
+with body_slot:
+    value = RENDERERS[question["type"]](question, saved_value, context)
 
 
 def persist(page_value):
@@ -648,7 +706,7 @@ is_last = next_idx is None
 # Pressing Siguiente on an unanswered page doesn't advance: it shows this
 # prompt instead, so skipping is a deliberate act and is recorded as such.
 if not answered and st.session_state.get("_omit_prompt") == question["id"]:
-    with st.container(border=True):
+    with prompt_slot.container(border=True):
         st.markdown(omit_prompt_message(question, value))
         omit_label = "Prefiero no contestar las que faltan" if question["type"] in ("likert_block", "group") else OMIT
         if st.button(omit_label, type="primary", key=f"_omit_btn_{idx}"):
@@ -677,7 +735,8 @@ if not answered and question["type"] == "consent":
 elif not answered and question["type"] == "self_id":
     blocked_help = "Debes seleccionar tu nombre para continuar."
 
-col_prev, col_next = st.columns(2)
+with nav_slot:
+    col_prev, col_next = st.columns(2)
 with col_prev:
     prev_clicked = st.button(
         "Anterior", icon=":material/arrow_back:", width="stretch", disabled=prev_idx is None, key=f"_prev_{idx}"

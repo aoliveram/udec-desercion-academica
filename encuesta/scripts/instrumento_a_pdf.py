@@ -227,17 +227,11 @@ class Doc:
 
     def consent(self, q):
         parts = [markdown(q["label"])]
-        if q.get("document"):
-            parts.append(
-                r"\vspace{4pt}\begin{tcolorbox}[enhanced,colback=white,colframe=stBorder,boxrule=0.6pt,arc=5pt,"
-                r"left=10pt,right=10pt,top=6pt,bottom=6pt,width=\linewidth]"
-                r"{\small$\rangle$\ \ Leer el documento completo}\end{tcolorbox}\vspace{-4pt}"
-                r"\note{Desplegable: al abrirlo muestra el documento completo, que va como anexo al final de este PDF.}"
-            )
         if q.get("document_pdf"):
             parts.append(
                 r"\vspace{2pt}\noindent\tcbox[on line,colback=white,colframe=stBorder,boxrule=0.6pt,arc=5pt,"
-                r"left=8pt,right=8pt,top=4pt,bottom=4pt]{\small $\downarrow$\ Descargar el documento (PDF)}\par"
+                r"left=8pt,right=8pt,top=4pt,bottom=4pt]{\small $\nearrow$\ Ver consentimiento completo (PDF)}\par"
+                r"\note{Se abre en otra pestaña. El texto completo va como anexo al final de este PDF.}"
             )
         members = q.get("members") or []
         parts.append(r"\vspace{6pt}")
@@ -265,18 +259,19 @@ class Doc:
             + "\n\\begin{multicols}{2}\\footnotesize\n"
             + listing
             + "\n\\end{multicols}"
+            + ("\\nextitem\n" + markdown(q["note"]) if q.get("note") else "")
         )
 
     def roster_checklist(self, q):
         parts = [
             *([rf"\emph{{{inline(q['intro'])}}}\par\vspace{{6pt}}"] if q.get("intro") else []),
-            rf"\qlabelbf{{{inline(q['label'])}}}",
+            rf"{{\large\bfseries {inline(q['label'])}\par}}\vspace{{2pt}}",
             r"\field{Buscar por nombre}{}",
             r"\vspace{6pt}",
         ]
         for cohort, people in self.roster.items():
             others = [p for p in people if p != self.self_name]
-            parts.append(rf"\qlabelbf{{{esc(cohort)}}}")
+            parts.append(rf"\vspace{{4pt}}$\vee$\ \ {esc(cohort)}\par\vspace{{2pt}}")
             parts.append(
                 r"\begin{multicols}{3}\raggedcolumns\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000"
             )
@@ -285,6 +280,7 @@ class Doc:
         parts.append(r"{\color{stBorderDis}\rule{\linewidth}{0.4pt}}\par\vspace{4pt}")
         parts.append(rf"\checkbox{{{esc(q['nobody_label'])}}}")
         parts.append(
+            r"\note{Los nombres de cada cohorte aparecen solo al tocarla, o al buscar. Aquí se muestran desplegados.}"
             rf"\note{{Al llegar a {q['max_selections']} marcados, las casillas restantes se desactivan y aparece "
             rf"«Llegaste al máximo de {q['max_selections']} personas». "
             rf"«{esc(q['nobody_label'])}» se desactiva si hay alguien marcado. La lista real tiene a toda "
@@ -306,7 +302,8 @@ class Doc:
 
     def likert_block(self, q):
         # Instruction in italics, each statement in bold and without a number, as in the app.
-        parts = [rf"\qlabel{{\itshape {inline(q['label'])}}}", r"\vspace{2pt}"]
+        paras = [p for p in q["label"].split("\n\n") if p.strip()]
+        parts = [r"\vspace{8pt}".join(rf"\qlabel{{\itshape {inline(p)}}}" for p in paras), r"\vspace{2pt}"]
         example = not self.shown_block_omit and q["id"] == self.omit_example_block
         helps = None if self.skip_option_help else q.get("option_help")
         for i, item in enumerate(q["items"], start=1):
@@ -515,7 +512,7 @@ agradecimiento.
         body = re.sub(r"\\(sub)*section\{", lambda m: m.group(0)[:-1] + "*{", body)  # unnumbered headings
         return (
             "\n\\newpage\n{\\fontsize{18}{22}\\selectfont\\bfseries Anexo: consentimiento informado completo}\\par"
-            "\\vspace{2pt}{\\small\\color{stMuted} El texto del desplegable «Leer el documento completo».}\\par"
+            "\\vspace{2pt}{\\small\\color{stMuted} El texto de «Ver consentimiento completo (PDF)».}\\par"
             "\\vspace{10pt}\n" + body
         )
 
