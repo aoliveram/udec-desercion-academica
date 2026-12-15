@@ -5,6 +5,10 @@ playground/
 encuesta/data/
 encuesta/.streamlit/secrets.toml
 
+# Copia del PDF del consentimiento que sirve la app
+encuesta/static/*
+!encuesta/static/.gitkeep
+
 # Entorno y archivos generados
 .venv/
 __pycache__/
@@ -21,5 +25,5 @@ __pycache__/
 # Notas personales
 Notas.txt
 
-# Plantillas del CEBB central (se descargan de vrid.udec.cl)
-comite-etica/plantillas-vrid/
+# Presentación al comité de ética: se maneja internamente, fuera del repo
+comite-etica/

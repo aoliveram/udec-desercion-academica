@@ -20,9 +20,9 @@ Queremos saber si la integración social y académica de los estudiantes (con qu
 
 ### Qué implica participar
 
-Si aceptas, responderás una encuesta en línea en varios momentos, hasta dos veces por semestre, durante un máximo de cuatro años. Cada aplicación toma entre 10 y 15 minutos. La encuesta pregunta por:
+Si aceptas, responderás una encuesta en línea en varios momentos, hasta dos veces por semestre, durante un máximo de cuatro años. Cada aplicación toma entre 8 y 13 minutos. La encuesta pregunta por:
 
-- Tus compañeros y compañeras: con quiénes pasas tiempo, a quiénes pides ayuda y con quiénes estudias, marcando nombres de una lista.
+- Tus compañeros y compañeras: con quiénes conversas sobre las cosas importantes para ti, a quiénes pides ayuda y con quiénes estudias, marcando nombres de una lista.
 - Tu experiencia de estudiar: compromiso con los estudios, confianza en tus capacidades académicas, sentido de pertenencia a la universidad, soledad, apoyo de tu familia y el trato que recibes de tus profesores y profesoras (sin preguntar nunca por un nombre).
 - Tus planes de seguir en tu carrera, cambiarte de carrera o dejar los estudios.
 - Algunos datos de contexto (por ejemplo, si trabajas o cuánto te demoras en llegar a la universidad).
@@ -39,7 +39,14 @@ Participar no te da un beneficio directo. Los resultados ayudarán a entender po
 
 ### Riesgos
 
-El riesgo es mínimo. Algunas preguntas tocan temas como la soledad, las relaciones con tus compañeros o el trato de tus profesores, y pueden causarte una leve incomodidad. El equipo no revisa respuestas individuales para detectar situaciones de riesgo, así que la encuesta no reemplaza los canales de apoyo o de denuncia de la Universidad. Puedes omitir cualquier pregunta. Si algo te afecta, puedes acudir a la Dirección de Servicios Estudiantiles (DISE) de la Universidad [POR COMPLETAR: contacto de la DISE] o escribir al investigador responsable.
+El riesgo es mínimo. Algunas preguntas tocan temas como la soledad, las relaciones con tus compañeros o el trato de tus profesores, y pueden causarte una leve incomodidad. El equipo no revisa respuestas individuales para detectar situaciones de riesgo, así que la encuesta no reemplaza los canales de apoyo o de denuncia de la Universidad. Puedes omitir cualquier pregunta. Si algo te afecta, puedes escribir al investigador responsable o acudir a:
+
+- **Ayuda urgente, a cualquier hora:** Línea de Prevención del Suicidio, \*4141 (gratis desde celulares).
+- **Orientación en salud mental:** Salud Responde, 600 360 7777, opción 2 (lunes a viernes, de 8:30 a 20:00).
+- **Psicóloga de la Facultad:** Italia Águila M., esaguila@udec.cl.
+- **Dirección de Servicios Estudiantiles (DISE):** disesalud@udec.cl, dise@udec.cl, Edificio Virginio Gómez.
+- **Centro de Apoyo al Desarrollo del Estudiante (CADE):** cade@udec.cl, +56 41 266 1404. Acompaña gratuitamente a estudiantes de pregrado en su adaptación universitaria.
+- **Violencia o discriminación de género:** Dirección de Equidad de Género y Diversidad Sexual (DEGyD), +56 9 6473 2663, degyd.udec.cl.
 
 ### Confidencialidad y protección de datos
 

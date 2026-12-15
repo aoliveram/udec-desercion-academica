@@ -5,6 +5,8 @@ address = "127.0.0.1"
 # show up in the open browser tab. Session state (and so a respondent's
 # position and answers) survives a rerun either way.
 runOnSave = true
+# Serves static/ (the consent PDF, copied there by app.py) at /app/static/.
+enableStaticServing = true
 enableXsrfProtection = true
 enableCORS = true
 maxUploadSize = 1

@@ -70,7 +70,7 @@ página se crea con una función de [`motor/preguntas.py`](motor/preguntas.py):
 | `info(id, texto)` | Texto sin pregunta: bienvenida, instrucciones, cierre |
 | `consentimiento(id, texto)` | Acepto / No acepto. «No acepto» termina la encuesta y borra lo respondido |
 | `identificacion(id)` | «¿Quién eres tú?»: la persona elige su nombre de la nómina |
-| `nominacion(id, texto, maximo=15)` | Casillas con la nómina, por cohorte y con buscador, más «No hay nadie» |
+| `nominacion(id, texto, maximo=15)` | Casillas con la nómina, por cohorte y con buscador, más «No hay nadie». Con `introduccion=`, una frase en cursiva sobre la pregunta |
 | `opcion_unica(id, texto, opciones)` | Una pregunta, una respuesta |
 | `bloque(id, texto, items, opciones)` | Varias afirmaciones con la misma escala en una página (escalas validadas). Con `ayudas=[...]`, cada opción muestra una burbuja al pasar el cursor |
 | `numero(id, texto, minimo=0, maximo=None)` | Un número entero; `maximo="nomina"` usa el tamaño de la nómina |
@@ -128,15 +128,16 @@ Un CSV por nómina, por ejemplo `cfisicas-2026.csv`:
 
 ```csv
 N,NOMBRE,COHORTE
-1,Antonia Araya Soto,Ingreso 2025
-2,Benjamín Contreras Díaz,Ingreso 2026
+1,Antonia Araya Soto,Cohorte 2025
+2,Benjamín Contreras Díaz,Cohorte 2026
 ```
 
 - `N`: código estable de cada persona. Las nominaciones se guardan por código y
   los seudónimos se calculan desde él. **Debe ser el mismo en la ola 2** para
   que la misma persona tenga el mismo id.
 - `NOMBRE`: lo que se ve en pantalla.
-- `COHORTE` (opcional): agrupa las listas.
+- `COHORTE` (opcional): agrupa las listas. El texto se ve en pantalla (por
+  ejemplo, «Cohorte 2026») y cada cohorte se despliega al tocarla.
 
 Sirve el CSV que exporta Excel (con `,` o `;`). La nómina tiene nombres reales,
 así que **nunca va dentro del repositorio**: va en `data/nominas/` (excluida
