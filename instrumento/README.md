@@ -11,6 +11,7 @@ validación, se carga en [`encuesta/instrumento.py`](../encuesta/instrumento.py)
 | [`items-Informe.docx`](items-Informe.docx) | El Word con las escalas, revisado y comentado por Aníbal y Yannely |
 | [`items-extraidos.pdf`](items-extraidos.pdf) (fuente: `items-extraidos.md`) | Los ítems copiados de cada paper, incluidas las escalas que quedaron fuera |
 | [`escalas-items.docx`](escalas-items.docx) | La versión anterior del Word, sin comentarios |
+| [`modulo-ia.md`](modulo-ia.md) | **Propuesta en discusión:** módulo de uso de IA (literatura, escalas candidatas e ítems) |
 
 Regla de oro: los ítems de una escala validada se copian **textuales** del
 artículo. Si se cambia la redacción, deja de ser la escala validada.
@@ -28,6 +29,7 @@ artículo. Si se cambia la redacción, deja de ser la escala validada.
 | Satisfacción académica | ESA | — | Fuera (se pisa con el UWES) |
 | Incivilidad docente | WIS corta (Di Marco et al., 2018) + 1 ítem nuevo | 5 | Entra (D19) |
 | Apoyo a la autonomía docente | LCQ-5 | — | Fuera |
+| Uso de inteligencia artificial | Ítems propios o DIA (Morales-García et al., 2024) | ~6 | En discusión ([`modulo-ia.md`](modulo-ia.md)) |
 
 Presupuesto: entre 45 y 57 ítems de escalas (5 a 6,5 min), según cuántas fases
 de intención vea cada persona. Con redes y contexto, la encuesta toma entre
