@@ -25,5 +25,5 @@ __pycache__/
 # Notas personales
 Notas.txt
 
-# Plantillas del CEBB central (se descargan de vrid.udec.cl)
-comite-etica/plantillas-vrid/
+# Presentación al comité de ética: se maneja internamente, fuera del repo
+comite-etica/

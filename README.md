@@ -19,7 +19,7 @@ modelo de integración de Tinto.
 | [`docs/reporte-yannely-2026.pdf`](docs/reporte-yannely-2026.pdf) ([md](docs/reporte-yannely-2026.md)) | Encuesta FCFM 2026: constructos candidatos, ejemplo completo (UCLA-3) y calendario |
 | [`docs/programa-curso-2026.pdf`](docs/programa-curso-2026.pdf) | Programa del curso guiado: horario de reuniones e hitos |
 | `informe-yannely-abandono-academico-udec.pdf` | Informe de agosto de 2026: problema, hipótesis, marco teórico y metodología |
-| [`comite-etica/`](comite-etica/) | Presentación al Comité de Ética de la CFM: protocolo, cartas, plantillas de la VRID y lista de lo que falta |
+| `comite-etica/` | Presentación al Comité de Ética de la CFM (protocolo y cartas). Se maneja internamente, fuera del repositorio |
 | [`papers/`](papers/) | Lecturas de referencia |
 
 ## Ejecutar la app
@@ -61,17 +61,7 @@ Para solo verlo en local, `quarto preview libro-psicometria-2026`.
 
 ## Pendientes (27 de noviembre de 2026)
 
-**Comité de ética (Fase I, CFM).** Se envían `comite-etica/02-protocolo-investigacion.docx` y la carta de compromiso (`comite-etica/plantillas-vrid/`). Después, la Decanatura envía la carta al comité de la UdeC (Fase II).
-
-- Aplicar al protocolo y a la carta a la Facultad (`.docx`):
-  - hasta dos olas por semestre, desde 2027-I;
-  - datos identificables hasta 4 años desde la primera encuesta;
-  - «asignaturas inscritas» y las evaluaciones docentes (agregadas, docentes codificados);
-  - la nómina la entregan las jefaturas de carrera después de la aprobación;
-  - DEGyD y Bienestar Estudiantil en el procedimiento ante malestar.
-- Completar en el protocolo: equipo donde se guardan los datos y quién lo administra, matrícula de la CFM en 2026, tipo de proyecto y financiamiento, y el nombre de quien preside el comité de la CFM.
-- CV de los cuatro integrantes (solicitados), carta de compromiso firmada por Hernán y autorización de la Decanatura.
-- `comite-etica/README.md` y `generar.sh` todavía apuntan a los `.md` antiguos: actualizarlos o borrarlos.
+**Comité de ética (Fase I, CFM).** Se maneja internamente: el protocolo, las cartas y la lista de lo que falta están en `comite-etica/`, fuera del repositorio.
 
 **Encuesta.**
 
